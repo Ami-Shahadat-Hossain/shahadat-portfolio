@@ -35,15 +35,15 @@ const workExperience = [
 ];
 
 const education = [
-  {
-    degree:
-      "Master of Business Administration (Major in Supply Chain Management)",
-    institution: "International Islamic University, Chittagong",
-    location: "Chattogram, Bangladesh",
-    period: "2017 – 2019",
-    description:
-      "Focused on software engineering, algorithms, and database management systems.",
-  },
+  // {
+  //   degree:
+  //     "Master of Business Administration (Major in Supply Chain Management)",
+  //   institution: "International Islamic University, Chittagong",
+  //   location: "Chattogram, Bangladesh",
+  //   period: "2017 – 2019",
+  //   description:
+  //     "Focused on supply chain operations, procurement, inventory management, and business process optimization, exploring the role of information technology, enterprise systems, and data-driven solutions in improving organizational efficiency and decision-making.",
+  // },
   {
     degree: "Bachelor of Science in Computer Science and Engineering",
     institution: "International Islamic University, Chittagong",
