@@ -54,7 +54,7 @@ const HeroSection = () => {
               </h1>
 
               <h2 className="text-lg md:text-xl font-semibold text-muted-foreground mb-4">
-                Software Engineer & Full-Stack Web Developer
+                Software Engineer & ERP Web Developer
               </h2>
 
               <p className="text-muted-foreground leading-relaxed mb-4 font-mono text-sm">

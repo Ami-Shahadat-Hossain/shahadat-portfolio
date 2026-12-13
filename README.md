@@ -7,7 +7,7 @@
 <h2 align="center">Mohammad Shahadat Hossain</h2>
 
 <p align="center">
-  <strong>Software Engineer & Full-Stack Web Developer</strong>
+  <strong>Software Engineer & ERP Developer</strong>
 </p>
 
 <p align="center">
