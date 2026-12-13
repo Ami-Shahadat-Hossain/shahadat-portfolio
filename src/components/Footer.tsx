@@ -50,7 +50,7 @@ const Footer = () => {
             </h3>{" "}
             <p className="font-mono text-sm text-[hsl(var(--footer-muted))] mb-4">
               {" "}
-              Software Engineer & Full-Stack Web Developer{" "}
+              Software Engineer & ERP Developer{" "}
             </p>{" "}
             <p className="font-mono text-sm text-[hsl(var(--footer-foreground))] leading-relaxed mb-6">
               {" "}
